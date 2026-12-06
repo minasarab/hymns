@@ -62,7 +62,7 @@
 
     function itemHTML(h, detail) {
         return '<a class="item" href="#/hymn/' + encodeURIComponent(hymnId(h)) + '">' +
-            '<span class="num">' + (h.number ? ar(h.number) : '·') + '</span>' +
+            '<span class="num">' + (h.number ? ar(h.number) : '') + '</span>' +
             '<span class="body"><span class="title">' + esc(h.title) + '</span>' +
             '<span class="meta">' + esc(detail || h.author || verseCount(h.verses.length)) + '</span></span></a>';
     }
@@ -96,7 +96,7 @@
     }
 
     function closingHTML() {
-        return '<footer class="closing">النصوص من كتاب الترانيم الروحية للكنائس الإنجيلية (١٩٩٠) · ' +
+        return '<footer class="closing">نصوص الترانيم من الكنائس الإنجيلية · ' +
             '<bdi style="white-space:nowrap">by Mina Nabil</bdi></footer>';
     }
 
@@ -110,7 +110,7 @@
         var list = listHTML();
         app.innerHTML = navHTML('home') +
             headHTML('الترانيم الإنجيلية', hymnCount(HYMNS.length),
-                'كتاب الترانيم كامل في جيبك: ابحث بالكلمة أو بالرقم، واقرأ الترنيمة من الموبايل بخط مريح.') +
+                'ترانيم الكنائس الإنجيلية في جيبك: ابحث بالكلمة أو بالرقم، واقرأ الترنيمة من الموبايل بخط مريح.') +
             '<section class="group"><p class="label">' +
                 (normalize(searchQuery.trim()) ? 'نتائج البحث' : 'الترانيم') + '</p>' +
             '<h2>' + (normalize(searchQuery.trim()) ? 'نتائج البحث' : 'كل الترانيم') + '</h2>' +
