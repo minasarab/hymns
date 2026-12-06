@@ -1,5 +1,5 @@
 // تخزين كامل التطبيق أول مرة يتفتح، وبعدها كل حاجة بتتقرا من الجهاز.
-const CACHE = 'hymns-v4';
+const CACHE = 'hymns-v5';
 const ASSETS = [
     './',
     './index.html',
